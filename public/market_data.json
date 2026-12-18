@@ -1,22 +1,22 @@
 {
   "MKT": {
-    "vix": 21.16,
-    "dxy": 106.08,
-    "yield10y": 4.97,
-    "lastUpdated": "2026-12-18 08:34 UTC"
+    "vix": 19.57,
+    "dxy": 106.4,
+    "yield10y": 4.98,
+    "lastUpdated": "2026-12-18 15:16 UTC"
   },
   "SENTIMENT": {
     "eur_usd": {
-      "retail_long": 43,
-      "retail_short": 57
+      "retail_long": 44,
+      "retail_short": 56
     },
     "gbp_usd": {
       "retail_long": 50,
       "retail_short": 50
     },
     "nasdaq": {
-      "retail_long": 64,
-      "retail_short": 36
+      "retail_long": 63,
+      "retail_short": 37
     }
   }
 }
